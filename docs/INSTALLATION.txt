@@ -1,0 +1,9 @@
+RUMBO – installierbare Offline-Web-App (PWA)
+
+1. ZIP entpacken und alle Dateien (index.html, sw.js, manifest.webmanifest, icon-192.png, icon-512.png) gemeinsam auf einem statischen HTTPS-Webspace in einem Ordner bereitstellen. Keine Datenbank und kein Backend nötig. Die ZIP-Datei selbst lässt sich nicht als App installieren.
+2. Die HTTPS-Adresse des Ordners mit Safari auf dem iPhone öffnen. Auf „Offline-Cache bereit“ achten. Diese Anzeige bedeutet, dass der Service Worker bereit ist; vor einer Reise zusätzlich den Flugmodus-Test durchführen.
+3. Safari > Teilen > Zum Home-Bildschirm > Hinzufügen (ggf. als Web-App öffnen). Die App über ihr Symbol starten, solange eine Verbindung besteht, bis „Offline-Cache bereit“ angezeigt wird.
+4. Flugmodus aktivieren und WLAN deaktivieren. Rumbo schließen und neu öffnen. Tagestraining, Wörterbuch und Audio prüfen. Alle Lerninhalte sind lokal gecacht; kein Account und keine Cloud nötig. Falls der Browser keine spanische Offline-Stimme anbietet, funktioniert die Textversion weiterhin. Die PWA enthält keine Mikrofon-Spracheingabe; hierfür die iOS-Version nutzen.
+5. Den Fortschritt regelmäßig über Einstellungen > Lernstand als JSON exportieren sichern. iOS kann bei Speicherknappheit oder manuell gelöschten Websitedaten den Offline-Cache oder den Lernstand entfernen. Die Web-App muss in diesem Fall erneut online geladen werden.
+
+Die Bereitstellung auf einem HTTPS-Webspace wurde nicht durchgeführt. Auf einem iPhone wurde die Installation nicht getestet. Alle Lerninhalte und die Lernlogik entsprechen der getesteten HTML-Version. Einmalige Online-Bereitstellung erforderlich. Keine 7-Tage-Signaturfrist wie bei der kostenlosen Xcode-Geräteinstallation.

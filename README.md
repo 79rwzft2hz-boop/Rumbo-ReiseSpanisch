@@ -16,6 +16,3 @@ Statische Startseite mit zwölf Reisephrasen, falls JavaScript in einer Dateivor
 
 ## Entwicklungsstand
 Siehe `ios/README.md`. Keine iPhone-Installation oder Signierung in der Erstellungsumgebung getestet.
-
-## Repository-Status
-Initialisierung: Die oben genannten App-Dateien müssen noch aus dem Gesamtpaket importiert werden.

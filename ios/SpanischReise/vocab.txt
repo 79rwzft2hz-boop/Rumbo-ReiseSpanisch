@@ -1,0 +1,373 @@
+# Grundlagen & Höflichkeit
+Hola|Hallo
+Buenos días|Guten Morgen
+Buenas tardes|Guten Tag (nachmittags)
+Buenas noches|Guten Abend / Gute Nacht
+Hasta luego|Bis später
+Hasta mañana|Bis morgen
+Por favor|Bitte
+Muchas gracias|Vielen Dank
+De nada|Gern geschehen
+Disculpe|Entschuldigen Sie|Perdón
+Con permiso|Darf ich vorbei?
+Sí|Ja
+No|Nein
+Está bien|In Ordnung
+Claro|Natürlich
+No hay problema|Kein Problem
+¿Cómo está?|Wie geht es Ihnen?
+Muy bien, gracias|Sehr gut, danke
+Mucho gusto|Freut mich
+Me llamo…|Ich heiße …
+Soy de Alemania|Ich komme aus Deutschland
+Estoy de vacaciones|Ich bin im Urlaub
+Hablo un poco de español|Ich spreche ein bisschen Spanisch
+No entiendo|Ich verstehe nicht
+¿Puede repetirlo, por favor?|Können Sie das bitte wiederholen?|¿Puede repetir, por favor?
+Más despacio, por favor|Langsamer, bitte
+¿Qué significa…?|Was bedeutet …?
+¿Cómo se dice… en español?|Wie sagt man … auf Spanisch?
+¿Habla inglés?|Sprechen Sie Englisch?
+¿Me puede ayudar?|Können Sie mir helfen?|¿Puede ayudarme?
+# Zahlen, Zeit & Geld
+cero|null
+uno|eins
+dos|zwei
+tres|drei
+cuatro|vier
+cinco|fünf
+seis|sechs
+siete|sieben
+ocho|acht
+nueve|neun
+diez|zehn
+once|elf
+doce|zwölf
+trece|dreizehn
+catorce|vierzehn
+quince|fünfzehn
+veinte|zwanzig
+veinticinco|fünfundzwanzig
+treinta|dreißig
+cuarenta|vierzig
+cincuenta|fünfzig
+sesenta|sechzig
+setenta|siebzig
+ochenta|achtzig
+noventa|neunzig
+cien|hundert
+mil|tausend
+hoy|heute
+mañana|morgen
+ayer|gestern
+ahora|jetzt
+más tarde|später
+la mañana|der Vormittag
+la tarde|der Nachmittag
+la noche|die Nacht
+¿Qué hora es?|Wie spät ist es?
+¿A qué hora sale?|Um wie viel Uhr fährt es ab?
+media hora|eine halbe Stunde
+¿Cuánto cuesta?|Wie viel kostet es?
+¿Aceptan tarjetas?|Akzeptieren Sie Karten?|¿Aceptan tarjeta?
+en efectivo|bar (mit Bargeld)
+la tarjeta|die Karte
+el cambio|das Wechselgeld
+el cajero automático|der Geldautomat
+el recibo|die Quittung|el comprobante
+# Flughafen & Einreise
+el aeropuerto|der Flughafen
+el vuelo|der Flug
+el pasaporte|der Reisepass
+la maleta|der Koffer
+el equipaje|das Gepäck
+el equipaje de mano|das Handgepäck
+la puerta de embarque|das Abfluggate
+la tarjeta de embarque|die Bordkarte
+la aduana|der Zoll
+la salida|der Ausgang
+la llegada|die Ankunft
+el retraso|die Verspätung
+la conexión|der Anschlussflug
+el asiento|der Sitzplatz
+la ventanilla|der Fensterplatz
+el pasillo|der Gang
+¿Dónde está la salida?|Wo ist der Ausgang?
+¿Dónde recojo mi equipaje?|Wo hole ich mein Gepäck ab?
+Mi maleta no ha llegado|Mein Koffer ist nicht angekommen
+Tengo un vuelo de conexión|Ich habe einen Anschlussflug
+Vengo de vacaciones|Ich komme für den Urlaub
+Me quedo dos semanas|Ich bleibe zwei Wochen
+Aquí está mi pasaporte|Hier ist mein Reisepass
+No tengo nada que declarar|Ich habe nichts zu verzollen
+¿Dónde puedo cambiar dinero?|Wo kann ich Geld wechseln?
+# Transport & Orientierung
+el taxi|das Taxi
+el autobús|der Bus|el bus
+la parada|die Haltestelle
+la terminal|der Busbahnhof / das Terminal
+el boleto|die Fahrkarte|el pasaje
+el conductor|der Fahrer
+el alquiler de carros|die Autovermietung|el alquiler de autos
+el carro|das Auto|el auto;el coche
+la gasolina|das Benzin
+la carretera|die Landstraße / Fernstraße
+la calle|die Straße
+la esquina|die Straßenecke
+la izquierda|links (Richtung)
+la derecha|rechts (Richtung)
+recto|geradeaus|derecho
+cerca|in der Nähe
+lejos|weit entfernt
+al lado de|neben
+frente a|gegenüber
+¿Dónde está…?|Wo ist …?
+¿Cómo llego al centro?|Wie komme ich ins Zentrum?
+¿Está lejos?|Ist es weit?
+¿Cuánto tarda el viaje?|Wie lange dauert die Fahrt?
+¿Me lleva a este hotel?|Bringen Sie mich zu diesem Hotel?|¿Puede llevarme a este hotel?
+¿Cuánto cobra hasta el centro?|Wie viel verlangen Sie bis ins Zentrum?
+¿Puedo pagar con tarjeta?|Kann ich mit Karte bezahlen?
+Pare aquí, por favor|Halten Sie bitte hier an
+Necesito un carro de alquiler|Ich brauche einen Mietwagen|Necesito un auto de alquiler
+¿Dónde está la gasolinera?|Wo ist die Tankstelle?
+¿Este bus va al centro?|Fährt dieser Bus ins Zentrum?|¿Este autobús va al centro?
+# Hotel & Unterkunft
+el hotel|das Hotel
+la habitación|das Zimmer|el cuarto
+la reserva|die Reservierung|la reservación
+la recepción|die Rezeption
+la llave|der Schlüssel
+la cama|das Bett
+la ducha|die Dusche
+el baño|das Badezimmer / die Toilette
+la toalla|das Handtuch
+el aire acondicionado|die Klimaanlage
+la caja fuerte|der Safe
+el desayuno|das Frühstück
+la piscina|der Pool
+el ascensor|der Aufzug
+Tengo una reserva|Ich habe eine Reservierung|Tengo una reservación
+A nombre de…|Auf den Namen …
+¿Está incluido el desayuno?|Ist das Frühstück inbegriffen?
+¿Cuál es la contraseña del wifi?|Wie lautet das WLAN-Passwort?
+¿A qué hora es la salida?|Um wie viel Uhr ist der Check-out?
+¿Puedo dejar aquí mi equipaje?|Kann ich mein Gepäck hier lassen?
+No funciona el aire acondicionado|Die Klimaanlage funktioniert nicht
+No hay agua caliente|Es gibt kein warmes Wasser
+¿Tiene otra habitación?|Haben Sie ein anderes Zimmer?
+¿Puede traerme otra toalla?|Können Sie mir ein weiteres Handtuch bringen?
+Quisiera una habitación tranquila|Ich hätte gern ein ruhiges Zimmer
+# Essen & Trinken
+el restaurante|das Restaurant
+la mesa|der Tisch
+el menú|die Speisekarte|la carta
+la cuenta|die Rechnung
+el agua|das Wasser
+el agua sin gas|stilles Wasser
+el agua con gas|Sprudelwasser
+el café|der Kaffee
+el té|der Tee
+la cerveza|das Bier
+el jugo|der Saft|el zumo
+el arroz|der Reis
+los frijoles|die Bohnen
+el pollo|das Hähnchen
+el pescado|der Fisch
+los mariscos|die Meeresfrüchte
+la carne|das Fleisch
+las verduras|das Gemüse
+la fruta|das Obst
+la sopa|die Suppe
+el pan|das Brot
+el huevo|das Ei
+picante|scharf (Essen)
+sin azúcar|ohne Zucker
+sin hielo|ohne Eis
+para llevar|zum Mitnehmen
+Una mesa para dos, por favor|Einen Tisch für zwei, bitte
+¿Me trae el menú, por favor?|Bringen Sie mir bitte die Speisekarte?|¿Me trae la carta, por favor?
+¿Qué me recomienda?|Was empfehlen Sie mir?
+Quisiera un café|Ich hätte gern einen Kaffee|Me gustaría un café
+Para mí, el pescado|Für mich den Fisch
+Sin picante, por favor|Nicht scharf, bitte
+¿Tiene algo vegetariano?|Haben Sie etwas Vegetarisches?
+Soy alérgico a…|Ich bin allergisch gegen …|Soy alérgica a…
+¿El agua es potable?|Ist das Wasser trinkbar?
+La cuenta, por favor|Die Rechnung, bitte
+¿Está incluido el servicio?|Ist der Service inbegriffen?
+Estuvo delicioso|Es war sehr lecker
+# Einkaufen & Markt
+el mercado|der Markt
+la tienda|das Geschäft
+el precio|der Preis
+la talla|die Kleidergröße
+el tamaño|die Größe (eines Gegenstands)
+la bolsa|die Tüte
+barato|günstig
+caro|teuer
+grande|groß
+pequeño|klein
+otro|ein anderer
+¿Cuánto vale esto?|Wie viel kostet das hier?|¿Cuánto cuesta esto?
+¿Tiene algo más barato?|Haben Sie etwas Günstigeres?
+Solo estoy mirando|Ich schaue mich nur um
+Me lo llevo|Ich nehme es
+¿Puedo probarlo?|Kann ich es anprobieren?
+¿Tiene otra talla?|Haben Sie eine andere Größe?
+¿Me da un descuento?|Geben Sie mir einen Rabatt?
+¿Dónde hay un supermercado?|Wo gibt es einen Supermarkt?
+Necesito un adaptador|Ich brauche einen Adapter
+# Ausflüge & Natur
+la playa|der Strand
+el mar|das Meer
+el río|der Fluss
+la montaña|der Berg
+el volcán|der Vulkan
+el bosque|der Wald
+la selva|der tropische Wald
+el sendero|der Wanderweg
+el guía|der Reiseleiter|la guía
+la excursión|der Ausflug
+la entrada|die Eintrittskarte / der Eingang
+el horario|die Öffnungszeiten / der Zeitplan
+el mapa|die Karte (Landkarte)
+la cámara|die Kamera
+el protector solar|die Sonnencreme|el bloqueador solar
+la lluvia|der Regen
+el sol|die Sonne
+¿A qué hora abre?|Um wie viel Uhr öffnet es?
+¿A qué hora cierra?|Um wie viel Uhr schließt es?
+¿Cuánto cuesta la entrada?|Wie viel kostet der Eintritt?
+¿Hay visitas guiadas?|Gibt es Führungen?
+¿Puedo tomar fotos?|Darf ich fotografieren?|¿Puedo sacar fotos?
+¿Es seguro caminar por aquí?|Ist es sicher, hier zu Fuß zu gehen?
+¿Dónde empieza el sendero?|Wo beginnt der Wanderweg?
+¿Se puede nadar aquí?|Kann man hier schwimmen?
+¿Qué tiempo va a hacer mañana?|Wie wird das Wetter morgen?
+# Gesundheit & Notfälle
+la farmacia|die Apotheke
+el hospital|das Krankenhaus
+el médico|der Arzt|la médica
+la policía|die Polizei
+la ambulancia|der Krankenwagen
+la emergencia|der Notfall
+el dolor|der Schmerz
+la fiebre|das Fieber
+la alergia|die Allergie
+la medicina|das Medikament|el medicamento
+la receta|das Rezept
+el seguro de viaje|die Reiseversicherung
+Necesito ayuda|Ich brauche Hilfe
+Necesito un médico|Ich brauche einen Arzt
+Me siento mal|Mir geht es schlecht
+Me duele la cabeza|Ich habe Kopfschmerzen
+Me duele el estómago|Ich habe Bauchschmerzen
+Tengo fiebre|Ich habe Fieber
+Tengo una alergia|Ich habe eine Allergie
+Llame a una ambulancia, por favor|Rufen Sie bitte einen Krankenwagen
+He perdido mi pasaporte|Ich habe meinen Reisepass verloren|Perdí mi pasaporte
+Me han robado el teléfono|Mein Telefon wurde gestohlen|Me robaron el teléfono
+¿Dónde está la farmacia más cercana?|Wo ist die nächste Apotheke?
+¿Puede llamar a la policía?|Können Sie die Polizei rufen?
+¿Puede escribirlo, por favor?|Können Sie es bitte aufschreiben?
+# Smalltalk & Menschen
+la familia|die Familie
+el amigo|der Freund|la amiga
+el trabajo|die Arbeit
+el viaje|die Reise
+el país|das Land
+la ciudad|die Stadt
+la música|die Musik
+la fotografía|die Fotografie
+la comida|das Essen
+el clima|das Klima
+¿De dónde es usted?|Woher kommen Sie?|¿De dónde es?
+¿Dónde vive?|Wo wohnen Sie?
+Es mi primera vez aquí|Ich bin zum ersten Mal hier
+Me gusta mucho este país|Dieses Land gefällt mir sehr
+Me gusta la fotografía|Ich mag Fotografie
+Viajo con mi familia|Ich reise mit meiner Familie
+¿Cuánto tiempo lleva aquí?|Wie lange sind Sie schon hier?
+¿Qué lugares me recomienda visitar?|Welche Orte empfehlen Sie mir zu besuchen?
+¿Qué hace usted?|Was machen Sie beruflich?|¿A qué se dedica?
+Trabajo en ingeniería|Ich arbeite im Ingenieurwesen
+¿Podemos hablar un poco en español?|Können wir ein bisschen Spanisch sprechen?
+Estoy aprendiendo español|Ich lerne Spanisch
+Fue un placer conocerle|Es war schön, Sie kennenzulernen|Fue un placer conocerlo;Fue un placer conocerla
+Que tenga un buen día|Ich wünsche Ihnen einen schönen Tag
+# Verben & Satzbausteine
+ser|sein (Identität / Eigenschaft)
+estar|sein (Zustand / Ort)
+tener|haben
+hacer|machen
+poder|können
+ir|gehen / fahren
+venir|kommen
+querer|wollen
+necesitar|brauchen
+buscar|suchen
+encontrar|finden
+comprar|kaufen
+pagar|bezahlen
+comer|essen
+beber|trinken
+hablar|sprechen
+entender|verstehen
+saber|wissen
+conocer|kennen
+ver|sehen
+llevar|tragen / mitnehmen
+traer|bringen
+esperar|warten
+salir|hinausgehen / abfahren
+llegar|ankommen
+abrir|öffnen
+cerrar|schließen
+ayudar|helfen
+decir|sagen
+pedir|bitten / bestellen
+¿Dónde?|Wo?
+¿Cuándo?|Wann?
+¿Cómo?|Wie?
+¿Por qué?|Warum?
+¿Qué?|Was?
+¿Quién?|Wer?
+¿Cuánto?|Wie viel?
+¿Cuál?|Welcher / welche / welches?
+porque|weil
+pero|aber
+también|auch
+entonces|dann / also
+siempre|immer
+nunca|nie
+muy|sehr
+un poco|ein bisschen
+Tengo que…|Ich muss …
+Voy a…|Ich werde … / Ich gehe …
+Me gustaría…|Ich würde gern …
+¿Puedo…?|Kann / darf ich …?
+Hay…|Es gibt …
+No hay…|Es gibt kein …
+# Region & Alltag
+Pura vida|Alles bestens / lockerer Gruß (Costa Rica)
+con gusto|sehr gern / gern geschehen
+ahorita|jetzt gleich / später (je nach Kontext)
+mande|Wie bitte? (regional, höflich)
+el celular|das Handy|el teléfono móvil
+la computadora|der Computer|el ordenador
+la plata|das Geld (umgangssprachlich)|el dinero
+el parqueo|der Parkplatz (regional)|el estacionamiento
+la soda|kleines einfaches Restaurant (Costa Rica)
+la pulpería|kleiner Laden (regional)
+el enchufe|die Steckdose
+la señal|das Signal / der Empfang
+la frontera|die Grenze
+el permiso|die Erlaubnis
+la propina|das Trinkgeld
+el servicio|der Service
+¿Hay wifi?|Gibt es WLAN?
+No tengo señal|Ich habe keinen Empfang
+¿Dónde puedo comprar una tarjeta SIM?|Wo kann ich eine SIM-Karte kaufen?
+¿Puede cargar mi teléfono aquí?|Können Sie mein Handy hier aufladen?
+¿Se puede pagar en dólares?|Kann man in Dollar bezahlen?
